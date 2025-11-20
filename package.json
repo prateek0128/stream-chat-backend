@@ -1,0 +1,21 @@
+{
+  "name": "expo-chat-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "expo-server-sdk": "^4.0.0",
+    "express": "^4.19.2",
+    "stream-chat": "^9.25.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
